@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.8.1
+- **The title bar counter and window buttons sit further left.** With the right-hand panel open, the desktop app shows more title bar icons, and the counter covered them. The counter now keeps 450 px (at 100% scaling) from the right edge instead of 350, and hides when the window is narrower than 860 px.
+
 ## 2.8.0
 - **Background-only sessions are green.** When a turn has ended and only a background command is still running (for example a watcher started with `run_in_background`), the card stays under Running but is drawn green with `background`, sorted last, and counted with the green sessions in the title bar counter instead of the blue ones. A background subagent or workflow still counts as work in progress (blue). The scanner reports this as `bgOnly` on each session.
 - Session metadata is also read from the desktop app's new data folder (`%LOCALAPPDATA%\Claude-Data\claude_*`), so cards open the right session again after the app moved it.
